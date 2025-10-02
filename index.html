@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shonky's Car Wash &amp; Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d141b] dark:text-slate-50">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="px-4 md:px-10 lg:px-40 flex justify-center">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7edf3] dark:border-b-slate-800 px-4 sm:px-10 py-3 w-full max-w-[960px]">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-[#0d141b] dark:text-slate-50">Shonky's Car Wash &amp; Detail</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-[#0d141b] dark:text-slate-50 hover:text-primary dark:hover:text-primary" href="#about">About</a>
+<a class="text-sm font-medium leading-normal text-[#0d141b] dark:text-slate-50 hover:text-primary dark:hover:text-primary" href="#services">Services</a>
+<a class="text-sm font-medium leading-normal text-[#0d141b] dark:text-slate-50 hover:text-primary dark:hover:text-primary" href="#gallery">Gallery</a>
+<a class="text-sm font-medium leading-normal text-[#0d141b] dark:text-slate-50 hover:text-primary dark:hover:text-primary" href="#testimonials">Testimonials</a>
+<a class="text-sm font-medium leading-normal text-[#0d141b] dark:text-slate-50 hover:text-primary dark:hover:text-primary" href="#location">Location</a>
+<a class="text-sm font-medium leading-normal text-[#0d141b] dark:text-slate-50 hover:text-primary dark:hover:text-primary" href="#contact">Contact</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+<div class="md:hidden">
+<button class="p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative" id="hero">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="@container">
+<div class="p-0 sm:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-none sm:rounded-lg items-center justify-center p-4" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA0Kwwo8nfBNCJnwSv_1D41dqjI0NxCHzno87MJwOAshaHgTCzRgmaKqoR8gSRzA8TnG9OKooEenrAL9K9arhIHTIIU1bAh5VPnf7GTsLA3gZdXZqSWSsxjfksU4Jx13dBkBuoDOhe22Ra8dlTWGYviLpNZgEHz2Uvd4BwClYv6txR6tVliV4GZP_FxYBYKKn1q8A5snH-vp4poz-XVp7EIZdhGu4XehQpQAruqm-RXBQE8ZoxzbLpZo-sJTAjDXhl-zGtLm0S71fmw');">
+<div class="flex flex-col gap-2 text-center bg-black/50 p-6 rounded-lg">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl">
+                                                Shonky's Car Wash &amp; Detail
+                                            </h1>
+<h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base">The Art of the Perfect Shine</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base hover:bg-primary/90 transition-colors">
+<span class="truncate">Book Your Detail</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10" id="about">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-[#0d141b] dark:text-slate-50">About Us</h2>
+<div class="flex flex-col md:flex-row gap-10 px-4 py-10 @container">
+<div class="flex flex-col gap-4 md:w-1/2">
+<h3 class="text-[#0d141b] dark:text-slate-50 tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl">
+                                        Our Story
+                                    </h3>
+<p class="text-[#0d141b] dark:text-slate-300 text-base font-normal leading-normal">
+                                        Shonky's Car Wash &amp; Detail was born from a deep passion for cars and a commitment to providing the highest quality of service. We believe in the art of the perfect shine, and our team of experts is dedicated to making your vehicle look its absolute best.
+                                    </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 p-0 md:w-1/2">
+<div class="flex flex-1 gap-3 rounded-lg border border-[#cfdbe7] dark:border-slate-800 bg-background-light dark:bg-background-dark p-4 flex-col">
+<span class="material-symbols-outlined text-primary">front_hand</span>
+<div class="flex flex-col gap-1">
+<h4 class="text-[#0d141b] dark:text-slate-50 text-base font-bold leading-tight">100% Hand-Washed</h4>
+<p class="text-[#4c739a] dark:text-slate-400 text-sm font-normal leading-normal">Gentle on your car's paint, tough on dirt and grime.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-[#cfdbe7] dark:border-slate-800 bg-background-light dark:bg-background-dark p-4 flex-col">
+<span class="material-symbols-outlined text-primary">shield</span>
+<div class="flex flex-col gap-1">
+<h4 class="text-[#0d141b] dark:text-slate-50 text-base font-bold leading-tight">Premium Ceramic Coating</h4>
+<p class="text-[#4c739a] dark:text-slate-400 text-sm font-normal leading-normal">Long-lasting protection with a brilliant, glossy finish.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-[#cfdbe7] dark:border-slate-800 bg-background-light dark:bg-background-dark p-4 flex-col col-span-1 sm:col-span-2">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<div class="flex flex-col gap-1">
+<h4 class="text-[#0d141b] dark:text-slate-50 text-base font-bold leading-tight">Expert Waxing</h4>
+<p class="text-[#4c739a] dark:text-slate-400 text-sm font-normal leading-normal">Enhance your car's shine and protect it from the elements.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10 bg-slate-100 dark:bg-slate-900" id="services">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-[#0d141b] dark:text-slate-50">Our Services</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Auto Detailing Work</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Comprehensive cleaning and reconditioning of your vehicle's interior and exterior.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Paint and Exterior Protection</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Application of protective coatings to shield your paint from the elements.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Car Wash</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">A thorough hand wash to make your car sparkle.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Engine Cleaning</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Degreasing and cleaning the engine bay for optimal performance and appearance.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Headlight Restoration</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Restoring cloudy or yellowed headlights to improve visibility and aesthetics.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Upholstery and Carpet Cleaning</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Deep cleaning of your car's interior fabrics to remove stains and odors.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Wheel and Rim Detailing</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Intensive cleaning and polishing of wheels and rims to remove brake dust and grime.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Full-Service Packages</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Bundled services for a complete car care solution at a great value.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Auto Bug and Sap Removal</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Safe and effective removal of stubborn bug and sap residues.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Car Window Cleaning</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Streak-free cleaning of all interior and exterior glass surfaces.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Exterior Detailing</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Focusing on restoring the exterior of your vehicle to its original glory.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<h3 class="font-bold text-lg mb-2">Interior Detailing</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">A meticulous clean of the entire interior cabin of your car.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10" id="gallery">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-[#0d141b] dark:text-slate-50">Our Work</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 p-4">
+<div class="relative group">
+<img alt="Before and After Detailing" class="h-auto max-w-full rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9j-S1O8lf0jiUrGqCI1BUaINL6J8wrzzhJLQtnHtuf3JoHrIojo4c5g0RzIfM4fWHfH8EU7P7psPDKPFSKuu5eiNp7_hnJ9x4N2_-PwTGP0v1ARYJrRRrQvyct1e4STaEKREdpiiY9JiRvSckcBC6S0eLu7VP1Y1GsWfSAsWeMTyDHZpwMQp6qNjxSimZXlEl2TbDnD0DO13dGvDE4ecZbZHDFxbrCyApWaGnwihFE2SpgVyarvsPtwUsYHOV_EBDZ929xOEpuNfI"/>
+<div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<p class="text-white text-center p-2">Before &amp; After</p>
+</div>
+</div>
+<div class="relative group">
+<img alt="Clean car exterior" class="h-auto max-w-full rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzs5AxDVZJ-ynZ4eW8Ns-2H0kJS_nrDKkap29A1oQa1Lwj67iKq9FVfp-ByRPEucIFnUvTKr3RD949MwydV3Gl10m_RkwU_dHKgW5EMGhLRxA8K_TyBlHjnVl26NmDzrxeOYo2k1Z9cXWFVtpXrXah1zFYtZb9siSSPSd74xPJD_55hoWlS_xKaFBJwXi811D-qg7-qRDBy2M0bouzF6u6Cwox_KKg49briH4CWtJC34pEp_pXgw2A9sX-6ZgVfyQIgly_VD8NMGpH"/>
+<div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<p class="text-white text-center p-2">Sparkling Exterior</p>
+</div>
+</div>
+<div class="relative group">
+<img alt="Shining car interior" class="h-auto max-w-full rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjBRIw4h8HxGByX_J1LSePkCa--zE4VTkpB8ku1aKPlHm9msJaoQLtD8iOwwP-6450LlsK4k-LnipEBv5zOU8kyw3EQcStoTCQrogtlsa3jM3Y2_StDKeDD9CLiEEZ4GAVkJKYRzQYRTkxKr9O2GCD01ONo6uBHW-H7vVNBGFYPCb4LzSRP1YSwjKid0KZNqpHasgpnTILBI9W4CJs24hwlB--u2e2_e6FdV9XypZtfHoSmunTKR8PDiABjcMZ0_4H74N0xGV1vQfF"/>
+<div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<p class="text-white text-center p-2">Immaculate Interior</p>
+</div>
+</div>
+<div class="relative group">
+<img alt="Car detailing in progress" class="h-auto max-w-full rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWblNiDqqYEQjpN7oPUpAqySfyp4jTyCYoTpuTfhDJ3eQjZlnMWhqPRf8eISjZ0QzlDy8vrkOcLNX_qoirHV1Qe6BQ0HXq1g49N1EE3H-gdoEIdrBSimLq2sRQ4lHPAJuKCRv1bB8lPGX7vj3Pk4J0NwsT2nNeSdsnpoFy9dQ0ck-K5IuNKWDIEiNZxNSraRK3iGrHDk4XaFHTFDo0N2ewhxFbhjzY2-9P0cHOoXntJwbxHSk1giI2msIJGwgEAxVOhmJ_qe6Y9wcy"/>
+<div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<p class="text-white text-center p-2">Attention to Detail</p>
+</div>
+</div>
+<div class="relative group">
+<img alt="Polished car body" class="h-auto max-w-full rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxAqM_zL3OhjUVxWiH-8HGh_W3I3By1dRpQ9xRlL8nI81E1knc5J-obmXhNL3xJWV5Ma7GAiwrGeYLnsf6FSWZ0dojKfdv6N30pej2RQWrCI4DFH4oXz4Lkx1toQd1HTQ_jdUPVNkCISDBqqDjT95Pj0nq9cO_BTw-ZM8psrVAnHV272HUwzhTkHzFWGe6cY_tvNqKJ81Q0dSeQWH6gGwC4lne64iq53WAALBpq5GpgQozMUdewdxWqMgumt7ap3MfOf-w5XaKtGvg"/>
+<div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<p class="text-white text-center p-2">Glossy Finish</p>
+</div>
+</div>
+<div class="relative group">
+<img alt="Clean car engine" class="h-auto max-w-full rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzWJKW6rTZ5TkQ8PfYh6lPUXwwY-AoBbiyryphwb-Q0jLypm47tu0ptvGESvVcwLj4DgCrTt_im-cK40Z0RJpLP-caLQ0u4LnSYkiNsWD4W0hKgy25AGoDBeQo0lf8oUtSpH2_tgka_lIM6kvHTdr115VxTTINe0Zp0HlPUuRjnL8OKrJU3VFCVFoUhUxIEU6X8coMZs1OajWH3wUUwo3hSuwjqK1S6q7U-hC6g1Z86SGLvf1TJjg3kRGUMimCLCBq55Y4MFdV069L"/>
+<div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<p class="text-white text-center p-2">Pristine Engine Bay</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10 bg-slate-100 dark:bg-slate-900" id="testimonials">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-[#0d141b] dark:text-slate-50">What Our Customers Say</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+</div>
+<blockquote class="text-gray-600 dark:text-gray-400 italic mb-4">"My car has never looked better! The attention to detail is incredible. I'll definitely be back."</blockquote>
+<p class="font-bold text-right">- Sarah J.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star_half</span>
+</div>
+</div>
+<blockquote class="text-gray-600 dark:text-gray-400 italic mb-4">"Great service and friendly staff. They did an amazing job on my SUV's interior."</blockquote>
+<p class="font-bold text-right">- Mike R.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg shadow-md">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+</div>
+<blockquote class="text-gray-600 dark:text-gray-400 italic mb-4">"The ceramic coating is worth every penny. My car shines like new and is so easy to clean now."</blockquote>
+<p class="font-bold text-right">- Emily T.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10" id="location">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-[#0d141b] dark:text-slate-50">Location &amp; Hours</h2>
+<div class="flex flex-col md:flex-row gap-10 px-4 py-10">
+<div class="md:w-1/2">
+<div class="w-full h-80 rounded-lg overflow-hidden">
+<iframe allowfullscreen="" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3374.8722210878345!2d-110.9754596255152!3d32.20816911674482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86d67104b2b2a613%3A0x6b772c5a04a0e1c6!2s208%20W%2029th%20St%2C%20Tucson%2C%20AZ%2085713%2C%20USA!5e0!3m2!1sen!2s!4v1709832731872!5m2!1sen!2s" style="border:0;" width="100%"></iframe>
+</div>
+</div>
+<div class="md:w-1/2 flex flex-col justify-center">
+<h3 class="text-xl font-bold mb-2">Address</h3>
+<p class="mb-4">208 W 29th St Tucson, AZ 85713</p>
+<h3 class="text-xl font-bold mb-2">Hours</h3>
+<ul class="list-disc list-inside">
+<li>Monday - Friday: 8:00 AM - 6:00 PM</li>
+<li>Saturday: 9:00 AM - 5:00 PM</li>
+<li>Sunday: Closed</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10 bg-slate-100 dark:bg-slate-900" id="contact">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-[#0d141b] dark:text-slate-50">Book Your Appointment</h2>
+<div class="p-4">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2" for="service">Select Service</label>
+<select class="w-full p-3 rounded-md bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-primary" id="service" name="service">
+<option>Auto Detailing Work</option>
+<option>Paint and Exterior Protection</option>
+<option>Car Wash</option>
+<option>Engine Cleaning</option>
+<option>Headlight Restoration</option>
+<option>Upholstery and Carpet Cleaning</option>
+<option>Wheel and Rim Detailing</option>
+<option>Full-Service Packages</option>
+<option>Auto Bug and Sap Removal</option>
+<option>Car Window Cleaning</option>
+<option>Exterior Detailing</option>
+<option>Interior Detailing</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2" for="date">Select Date</label>
+<input class="w-full p-3 rounded-md bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-primary" id="date" type="date"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2" for="time">Select Time</label>
+<input class="w-full p-3 rounded-md bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-primary" id="time" type="time"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2" for="name">Name</label>
+<input class="w-full p-3 rounded-md bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-primary" id="name" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2" for="email">Email</label>
+<input class="w-full p-3 rounded-md bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-primary" id="email" placeholder="Your Email" type="email"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2" for="phone">Phone</label>
+<input class="w-full p-3 rounded-md bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-700 focus:outline-none focus:ring-2 focus:ring-primary" id="phone" placeholder="Your Phone Number" type="tel"/>
+</div>
+<div class="md:col-span-2">
+<button class="flex w-full min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-slate-50 text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Request Appointment</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</div>
+</body></html>
